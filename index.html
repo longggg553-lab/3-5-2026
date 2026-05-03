@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhóm 7</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .member {
+            background: white;
+            margin: 15px auto;
+            padding: 15px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .member:hover {
+            transform: scale(1.05);
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            border: none;
+            background: #007BFF;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .info {
+            display: none;
+            margin-top: 10px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌟 Nhóm 7 🌟</h1>
+    <p>Ban Thanh Niên Gia Định</p>
+</header>
+
+<div class="container">
+
+    <div class="member">
+        <h3>Nguyễn Văn A</h3>
+        <p>Frontend Developer</p>
+        <button onclick="toggleInfo(0)">Xem thêm</button>
+        <div class="info">
+            <p>Chuyên HTML, CSS, React</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <h3>Trần Thị B</h3>
+        <p>Backend Developer</p>
+        <button onclick="toggleInfo(1)">Xem thêm</button>
+        <div class="info">
+            <p>Chuyên Node.js, Database</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <h3>Lê Văn C</h3>
+        <p>UI/UX Designer</p>
+        <button onclick="toggleInfo(2)">Xem thêm</button>
+        <div class="info">
+            <p>Thiết kế giao diện đẹp và dễ dùng</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function toggleInfo(index) {
+        let infos = document.querySelectorAll(".info");
+        if (infos[index].style.display === "block") {
+            infos[index].style.display = "none";
+        } else {
+            infos[index].style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>

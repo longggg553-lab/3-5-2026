@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhóm của chúng tôi</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            text-align: center;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .team-img {
+            max-width: 90%;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .team-img:hover {
+            transform: scale(1.03);
+        }
+
+        .desc {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #333;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background: #007BFF;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .extra {
+            display: none;
+            margin-top: 15px;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌟 Nhóm của chúng tôi 🌟</h1>
+    <p>Đoàn kết - Sáng tạo - Nhiệt huyết</p>
+</header>
+
+<div class="container">
+    <img src="team.jpg" alt="Ảnh nhóm" class="team-img">
+
+    <div class="desc">
+        Đây là tập thể của chúng tôi – những con người năng động, cùng nhau học tập và phát triển.
+    </div>
+
+    <button onclick="toggleText()">Xem thêm</button>
+
+    <div class="extra" id="extraText">
+        <p>Nhóm luôn hướng tới sự sáng tạo, hỗ trợ lẫn nhau và cùng đạt mục tiêu chung.</p>
+    </div>
+</div>
+
+<script>
+    function toggleText() {
+        let text = document.getElementById("extraText");
+        if (text.style.display === "block") {
+            text.style.display = "none";
+        } else {
+            text.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
